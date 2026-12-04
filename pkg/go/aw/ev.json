@@ -1,4 +1,4 @@
 {
-  "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream": ["v1.7.28","gomod:github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream@v1.7.28","sha256-7p7PdkPdjSJEkZfVD0JOIT8t2avqOnftaWkpVM+NVoI=",1795638306,["github.com/aws/smithy-go"]],
-  "github.com/aws/aws-sdk-go-v2/service/eventbridge": ["v1.55.12","gomod:github.com/aws/aws-sdk-go-v2/service/eventbridge@v1.55.12","sha256-R3hjoesLKU5ycA6LTYbqANe6E9bqMDzAM+uWwnK45HY=",1795638306,["github.com/aws/aws-sdk-go-v2","github.com/aws/aws-sdk-go-v2/internal/configsources","github.com/aws/aws-sdk-go-v2/internal/endpoints/v2","github.com/aws/aws-sdk-go-v2/internal/v4a","github.com/aws/smithy-go"]]
+  "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream": ["v1.7.29","gomod:github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream@v1.7.29","sha256-XeZH1Op4Vek8/0HYyL/8hXYqwHZOQOkdejtFjBOtHvg=",1795807028,["github.com/aws/smithy-go"]],
+  "github.com/aws/aws-sdk-go-v2/service/eventbridge": ["v1.55.13","gomod:github.com/aws/aws-sdk-go-v2/service/eventbridge@v1.55.13","sha256-hmp/EfG8kaats/tgjXDIFMFms7Pckm4l2KBr9wTXfhU=",1795807028,["github.com/aws/aws-sdk-go-v2","github.com/aws/aws-sdk-go-v2/internal/configsources","github.com/aws/aws-sdk-go-v2/internal/endpoints/v2","github.com/aws/aws-sdk-go-v2/internal/v4a","github.com/aws/smithy-go"]]
 }
