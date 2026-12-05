@@ -1,3 +1,3 @@
 {
-  "github.com/aws/aws-sdk-go-v2/service/signin": ["v1.12.1","gomod:github.com/aws/aws-sdk-go-v2/service/signin@v1.12.1","sha256-1lsuhw+587jYQsxTkMgeqcZRHn2+9ih7ipYS8nGkxE8=",1793386357,["github.com/aws/aws-sdk-go-v2","github.com/aws/aws-sdk-go-v2/internal/configsources","github.com/aws/aws-sdk-go-v2/internal/endpoints/v2","github.com/aws/smithy-go"]]
+  "github.com/aws/aws-sdk-go-v2/service/signin": ["v1.14.2","gomod:github.com/aws/aws-sdk-go-v2/service/signin@v1.14.2","sha256-/S873Mb5UVd128RfdEOoxGiXlVcISgQ/qCUCjNVZBgg=",1795807028,["github.com/aws/aws-sdk-go-v2","github.com/aws/aws-sdk-go-v2/internal/configsources","github.com/aws/aws-sdk-go-v2/internal/endpoints/v2","github.com/aws/smithy-go"]]
 }

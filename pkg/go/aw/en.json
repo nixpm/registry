@@ -1,4 +1,4 @@
 {
-  "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2": ["v2.8.8","gomod:github.com/aws/aws-sdk-go-v2/internal/endpoints/v2@v2.8.8","sha256-AKjjE1vdGjdnxoWZFn+QB+5A4LmOIupriigDo8yaTf8=",1793124919,["github.com/aws/aws-sdk-go-v2","github.com/aws/smithy-go"]],
-  "github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery": ["v1.13.13","gomod:github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery@v1.13.13","sha256-yrZSSB+c3Md92euQoRLqdFbOz7zJ0lkdfv55J7Vlhc0=",1795638306,["github.com/aws/aws-sdk-go-v2","github.com/aws/smithy-go"]]
+  "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2": ["v2.8.14","gomod:github.com/aws/aws-sdk-go-v2/internal/endpoints/v2@v2.8.14","sha256-OjefSMnhRiu5qmYPXYO1zCvHm2APOl4bqLfXkw9EB54=",1795807028,["github.com/aws/aws-sdk-go-v2","github.com/aws/smithy-go"]],
+  "github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery": ["v1.13.14","gomod:github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery@v1.13.14","sha256-p9Li9unPMfXfAhxNDzQT0gN+DJqZqJela8JwesfnFSE=",1795807028,["github.com/aws/aws-sdk-go-v2","github.com/aws/smithy-go"]]
 }
