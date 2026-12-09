@@ -1,4 +1,4 @@
 {
-  "github.com/DataDog/datadog-agent/comp/def": ["v0.86.0","gomod:github.com/DataDog/datadog-agent/comp/def@v0.86.0","sha256-vRDfDQ1GcoQxcfZIvmhVXpj3LiapaMEQvDAdJZm52w4=",1795213445,["github.com/stretchr/testify"]],
+  "github.com/DataDog/datadog-agent/comp/def": ["v0.86.1","gomod:github.com/DataDog/datadog-agent/comp/def@v0.86.1","sha256-ib/6i2Yztj95V33FcIrFDsJN+CzPwsNH5Ps23LQQq+E=",1796738490,["github.com/stretchr/testify"]],
   "github.com/DataDog/datadog-agent/comp/trace/compression/def": ["v0.86.0","gomod:github.com/DataDog/datadog-agent/comp/trace/compression/def@v0.86.0","sha256-vuaH7dUAlRSAVTU0TxCcBCzhW+LByTfrISaoYgr2+qg=",1795213445]
 }
