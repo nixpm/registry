@@ -1,3 +1,3 @@
 {
-  "github.com/DataDog/datadog-agent/pkg/config/model": ["v0.86.2","gomod:github.com/DataDog/datadog-agent/pkg/config/model@v0.86.2","sha256-UnfHu9BU/itX9HkK5i0ERvyJjYolfDEVhT4h90bP1ow=",1797358205]
+  "github.com/DataDog/datadog-agent/pkg/config/model": ["v0.86.3","gomod:github.com/DataDog/datadog-agent/pkg/config/model@v0.86.3","sha256-0Ldi2jFwKeYRqPf8jpCWspdIXErGggA6gvrhpkZs8i0=",1797581971]
 }
