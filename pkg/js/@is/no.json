@@ -1,3 +1,3 @@
 {
-  "@isaacs/nonrecursive-glob-match": ["1.1.0","npm:@isaacs/nonrecursive-glob-match@1.1.0","sha256-rNXl/UjlErBMG97I5EpOranquziszEeEeRsSQE+t1Nk=",1793914705]
+  "@isaacs/nonrecursive-glob-match": ["1.1.0","npm:@isaacs/nonrecursive-glob-match@1.1.0","sha256-rNXl/UjlErBMG97I5EpOranquziszEeEeRsSQE+t1Nk=",1793914705,[],{"insecure":["GHSA-69rp-mmxg-f33g (CVE-2026-162208): minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns"]}]
 }
